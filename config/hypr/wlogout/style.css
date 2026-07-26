@@ -1,0 +1,63 @@
+/* Base window background (dim / blur area) */
+window {
+    background-color: rgba(0,0,0,0.75);
+}
+
+/* Container for all buttons */
+grid {
+    margin: 200px 0px;
+    padding: 5px;
+    background-color: rgb(14,40,63);
+    border-radius: 100px;
+}
+
+/* General button styling */
+button {
+    color: #e0def4;
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+    background-repeat: no-repeat;
+    background-position: center 35%;
+    background-size: 38px;
+    margin: 0px;
+    padding: 20px 10px;
+    transition: all 0.25s ease-in-out;
+}
+
+/* Outer corner rounding for first and last buttons */
+button:first-child {
+    border-top-left-radius: 28px;
+    border-bottom-left-radius: 28px;
+}
+
+button:last-child {
+    border-top-right-radius: 28px;
+    border-bottom-right-radius: 28px;
+}
+
+/* Hover effect: Expands top/bottom and brightens */
+button:hover {
+    background-color: rgb(24,110,187); /* Active pinkish-purple color */
+    background-size: 100px;
+    color: #ffffff;
+    margin-top: -100px;
+    margin-bottom: -100px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    border-radius: 30px;
+}
+
+/* Individual Icon Definitions */
+#lock {
+    background-image: image(url("icons/lock_white.png"));
+}
+#logout {
+    background-image: image(url("icons/logout_white.png"));
+}
+#shutdown {
+    background-image: image(url("icons/shutdown_white.png"));
+}
+#reboot {
+    background-image: image(url("icons/reboot_white.png"));
+}

@@ -1,0 +1,4 @@
+[server]
+style = "/home/user/.config/hypr/swayosd/style.css"
+max_volume = 150
+show_percentage = true

@@ -1,0 +1,74 @@
+.control-center {
+  background: rgba(200,200,200, 0.6);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  margin: 12px;
+  padding: 20px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.notification-content {
+  color: #ffffff;
+}
+
+.notification {
+  background: rgba(200,200,200, 0.6);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 1);
+  padding: 14px;
+  margin: 10px;
+}
+
+.notification:hover {
+  background: rgba(200,200,200, 0.6);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 1);
+  padding: 14px;
+  margin: 10px;
+}
+
+.summary {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.body {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 13px;
+  margin-top: 3px;
+  line-height: 1.4;
+}
+
+.notification-default-image {
+  background: #ffffff;
+  border-radius: 6px;
+  color: #1a1a1a;
+  padding: 6px;
+  margin-right: 14px;
+}
+
+.widget-title {
+  margin-bottom: 16px;
+}
+
+.widget-title > label {
+  font-size: 17px;
+  font-weight: 600;
+  color: #ffffff;
+  letter-spacing: -0.2px;
+}
+
+.widget-title button {
+  background: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  padding: 5px 14px;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.widget-title button:hover {
+  background: rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+}

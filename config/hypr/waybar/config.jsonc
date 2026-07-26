@@ -1,0 +1,101 @@
+{
+    "layer": "top",
+    
+    "position": "top",
+
+    "margin-top": 10,
+
+    "modules-left":[],
+
+    "modules-center":[
+        "group/right",
+        "hyprland/workspaces"
+    ],
+
+    "modules-right":[],
+    
+    "group/right":{
+        "orientation": "horizontal",
+        "modules": [
+            "clock",
+            "group/system"
+        ]
+
+    },
+
+    "group/system":{
+        "orientation": "horizontal",
+        "modules": [
+            "pulseaudio",
+            "bluetooth",
+            "network",
+            "battery"
+        ]
+    },
+
+    "hyprland/workspaces":{
+        "format": "{id}",
+        "enable-bar-scroll": true,
+        "reverse-direction": true
+    },
+    
+    "clock": {
+        "format": "{:%I:%M %p}",
+        "format-alt": "{:%a %d  }",
+        "interval": 60,
+        "tooltip": false
+    },
+
+    "pulseaudio": {
+        "format": "{icon}",
+        "format-muted": "",
+        "format-icons": ["", "", ""],
+        "tooltip": true,
+        "tooltip-format": "{volume}%",
+       	"on-click": "pavucontrol",
+        "on-scroll-up": "swayosd-client --output-volume raise",
+        "on-scroll-down": "swayosd-client --output-volume lower"
+    },
+    
+    "bluetooth": {
+        "format": "󰂯",
+        "format-disabled": "{icon}",
+    	"format-no-controller": "{icon}",
+    	"format-connected": "{icon}",
+        "format-disconnected": "{icon}",
+        "format-icons": {
+            "disabled": "󰂲",
+            "no-controller": "󰂯",
+            "connected": "󰂱",
+            "disconnected": "󰂯"
+        },
+        "tooltip": true,
+        "tooltip-format-disabled": "Bluetooth Off",
+        "tooltip-format-on":"Bluetooth On",
+        "tooltip-format-connected":"{device_alias}",
+        "on-click": "rfkill list bluetooth | grep -q 'Soft blocked: yes' && rfkill unblock bluetooth || rfkill block bluetooth",
+        "on-click-right": "blueman-manager"
+    },
+
+    "network": {
+        "format": "{icon}",
+        "format-disabled": "󰤭",
+        "format-disconnected": "󰤪",
+        "format-ethernet": "",
+        "tooltip": true,
+        "tooltip-format-wifi": "{essid}",
+        "tooltip-format-disabled": "Disabled",
+        "tooltip-format-disconnected": "Disconnected",
+        "tooltip-format-ethernet": "{essid}",
+        "on-click": "nmcli radio wifi | grep -q 'enabled' && nmcli radio wifi off || nmcli radio wifi on",
+        "on-click-right":"kitty -e nmtui",
+        "format-icons":["󰤯", "󰤟", "󰤢", "󰤥", "󰤨"]
+    },
+
+    "battery": {
+        "format": "{capacity}",
+        "format-charging": "Charging {capacity}",
+        "format-plugged": "Charging {capacity}",
+        "tooltip": false
+    }
+}

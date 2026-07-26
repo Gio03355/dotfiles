@@ -1,0 +1,29 @@
+window#osd {
+  background-color: rgba(190,190,190, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 40px;
+  box-shadow: 
+    inset 2px 2px 6px rgba(255, 255, 255, 0.4),
+    inset -2px -2px 6px rgba(0, 0, 0, 0.15);
+}
+
+window#osd image {
+  color: white;
+  border: none;
+}
+
+window#osd progress {
+  background-color: white;
+}
+
+window#osd trough {
+  background: grey;
+}
+
+window#osd progressbar:disabled {
+  background-color: black;
+}
+
+window#osd label {
+  color: white;
+}

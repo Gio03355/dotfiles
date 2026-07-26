@@ -1,0 +1,155 @@
+* {
+  font-family: "Ubuntu", sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+}
+
+#right {
+  background-color: white;
+  border-radius: 30px;
+  padding: 0px 2px 0px 15px;
+  margin: 0px 5px 0px 5px;
+}
+
+#system {
+  background-image: linear-gradient(to top right, rgb(87,167,230), rgb(132,188,235));
+  border-radius: 30px;
+  padding: 0px 10px;
+  margin: 2px 0px;
+}
+
+tooltip {
+    background-color: rgba(255, 255, 255, 0.9);
+    border: 0.5px solid rgba(0, 0, 0, 0.9);
+    border-radius: 30px;
+    box-shadow: none;
+}
+
+tooltip label {
+    text-shadow: none;
+    color: rgb(0, 0, 0);
+    padding: 6px 15px;
+}
+
+#clock,
+#clock.alt {
+  color: black;
+  margin: 5px 10px 0px 5px;
+}
+
+#pulseaudio {
+  color: black;
+  margin: 5px 1px 5px 5px;
+  padding: 0px 5px 0px 0px;
+  border: 1px solid transparent;
+  border-radius: 30px;
+  min-width: 20px;
+  transition: all 0.3s cubic-bezier(0.55, 0, 0.1, 1);
+}
+
+#pulseaudio:hover {
+    border-radius: 20px;
+    padding: 0px 5px 0px 0px;
+    background-color: white;
+    border: 1px solid transparent;
+    min-width: 40px;
+
+}
+
+#bluetooth {
+  color: black;
+  margin: 5px 5px 5px 7px;
+  padding: 0px;
+  border: 1px solid transparent;
+  border-radius: 30px;
+  min-width: 20px;
+  transition: all 0.3s cubic-bezier(0.55, 0, 0.1, 1);
+}
+
+#bluetooth:hover {
+    border-radius: 20px;
+    padding: 0px 0px 0px 0px;
+    background-color: white;
+    border: 1px solid transparent;
+    min-width: 40px;
+
+}
+
+#network {
+  color: black;
+  margin: 5px 1px 5px 3px;
+  padding: 0px;
+  border: 1px solid transparent;
+  border-radius: 30px;
+  min-width: 20px;
+  transition: all 0.3s cubic-bezier(0.55, 0, 0.1, 1);
+}
+
+#network:hover {
+    border-radius: 20px;
+    padding: 0px 0px 0px 0px;
+    background-color: white;
+    border: 1px solid transparent;
+    min-width: 40px;
+
+}
+
+#battery {
+  background-color: white;
+  color: black;
+  margin: 5px 0px 5px 10px;
+  padding: 3px 10px 0px 10px;
+  border-radius: 30px;
+}
+
+#battery.charging,
+#battery.plugged {
+  color:rgb(57,126,183);
+}
+
+
+window#waybar {
+  background-color: transparent;
+  border-radius: 30px;
+}
+
+#workspaces {
+  background-color: white;
+  border-radius: 30px;
+  padding: 0px 10px;
+  margin: 0px 5px 0px 5px;
+}
+
+#workspaces button {
+    border-radius: 20px;
+    min-height: 25px;
+    min-width: 25px;
+    margin: 7px 2px;
+    padding: 0px 0px;
+    transition: all 0.3s cubic-bezier(0.55, 0, 0.1, 1);
+}
+
+#workspaces button.active{
+    background-image: linear-gradient(to top right, rgb(87,167,230), rgb(132,188,235));
+    border: 1px solid rgb(150,191,223);
+    min-height: 25px;
+    min-width: 40px;
+    margin: 7px 2px;
+    padding: 0px 10px;
+    box-shadow: none;
+}
+
+#workspaces button:hover {
+    background-color: transparent;
+    border: 1px solid rgb(0, 0, 0);
+    min-width: 40px;
+}
+
+#workspaces button.active:hover {
+    background-color: transparent;
+    background-image: none;
+    border: 1px solid rgb(150,191,223);
+}
